@@ -1,0 +1,4 @@
+﻿# Install dependencies separately for each task.
+# Task 1: pip install -r task-1-maintenance-agent/requirements.txt
+# Task 4: pip install -r task-4-rag-assistant/requirements.txt
+# Use a separate virtual environment for each task.

@@ -1,0 +1,42 @@
+﻿[
+  {
+    "question": "How do I inspect an industrial conveyor belt?",
+    "expected": "Retrieve belt inspection instructions."
+  },
+  {
+    "question": "What should I check if the conveyor belt is vibrating?",
+    "expected": "Retrieve belt tension, roller alignment and component inspection guidance."
+  },
+  {
+    "question": "What can cause unusual mechanical noise?",
+    "expected": "Retrieve troubleshooting information about loose components, rollers, bearings and lubrication."
+  },
+  {
+    "question": "What should I do before performing machine repairs?",
+    "expected": "Retrieve machine stopping, energy isolation and lockout/tagout safety instructions."
+  },
+  {
+    "question": "What checks are recommended for conveyor rollers?",
+    "expected": "Retrieve roller alignment, wear and damage information."
+  },
+  {
+    "question": "What should be checked when a sensor is not responding?",
+    "expected": "Retrieve sensor connection, cable and power supply guidance."
+  },
+  {
+    "question": "What maintenance checks should be performed daily?",
+    "expected": "Retrieve daily preventive maintenance guidance."
+  },
+  {
+    "question": "What should be done when equipment overheats?",
+    "expected": "Retrieve overheating safety and troubleshooting information."
+  },
+  {
+    "question": "What is the exact calibration interval for this sensor?",
+    "expected": "State insufficient information because no exact interval is documented."
+  },
+  {
+    "question": "Who invented the telephone?",
+    "expected": "State that the maintenance knowledge base does not provide sufficient information."
+  }
+]

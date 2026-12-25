@@ -1,0 +1,17 @@
+﻿MACHINE: INDUSTRIAL CONVEYOR BELT
+
+ROUTINE MAINTENANCE
+
+1. Inspect conveyor belt tension regularly.
+2. Check the belt surface for cracks, tears, and unusual wear.
+3. Check for unusual vibration during normal operation.
+4. Inspect conveyor rollers for alignment and visible damage.
+5. Lubricate moving components according to the equipment manufacturer's instructions.
+6. Keep the conveyor area clean and free from accumulated debris.
+7. Record inspection findings in the maintenance log.
+
+BELT INSPECTION
+
+Inspect the belt along its accessible length for uneven wear and damage.
+Check that the belt tracks centrally and does not rub against the frame.
+Investigate unusual noise or vibration before returning equipment to normal service.

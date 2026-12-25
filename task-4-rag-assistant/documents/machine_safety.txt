@@ -1,0 +1,18 @@
+﻿INDUSTRIAL MACHINE SAFETY INSTRUCTIONS
+
+BEFORE MAINTENANCE OR REPAIR
+
+1. Stop the machine before performing maintenance or repairs.
+2. Isolate all applicable energy sources before beginning work.
+3. Apply the site's lockout and tagout procedure.
+4. Verify that hazardous energy has been controlled before touching moving parts.
+5. Allow hot components to cool before handling them.
+6. Wear the personal protective equipment required by the site procedure.
+7. Only trained and authorized personnel should perform maintenance work.
+
+RESTARTING EQUIPMENT
+
+Inspect the work area and confirm that tools and loose materials have been removed.
+Ensure guards and protective devices are correctly restored.
+Follow the approved site procedure before restarting equipment.
+Never bypass a machine guard or safety interlock.

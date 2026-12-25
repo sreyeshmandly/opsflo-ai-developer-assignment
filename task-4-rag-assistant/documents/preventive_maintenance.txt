@@ -1,0 +1,24 @@
+﻿PREVENTIVE MAINTENANCE GUIDANCE
+
+DAILY CHECKS
+
+1. Observe equipment for unusual noise and vibration.
+2. Check for visible leaks, damage, or loose components.
+3. Confirm that safety guards are in place.
+4. Keep equipment surroundings clean.
+5. Record abnormal observations.
+
+WEEKLY CHECKS
+
+1. Inspect conveyor belt condition and tracking.
+2. Inspect accessible rollers and mounting points.
+3. Check for visible wear on moving components.
+4. Review maintenance records for recurring faults.
+
+PERIODIC MAINTENANCE
+
+Lubrication intervals, component replacement intervals, and detailed inspection
+frequencies must follow the specific equipment manufacturer's recommendations.
+
+This document does not establish universal torque values, temperature limits,
+or calibration intervals.

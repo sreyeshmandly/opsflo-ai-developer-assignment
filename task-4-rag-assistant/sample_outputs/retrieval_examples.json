@@ -1,0 +1,222 @@
+[
+  {
+    "timestamp": "2026-12-25T08:06:58.151468+00:00",
+    "query": "What should an operator do before cleaning a machine?",
+    "retrieved_chunks": [
+      {
+        "source": "machine_safety.txt",
+        "text": "BEFORE MAINTENANCE OR REPAIR\n\n1. Stop the machine before performing maintenance or repairs.\n2. Isolate all applicable energy sources before beginning work.\n3. Apply the site's lockout and tagout procedure.\n4. Verify that hazardous energy has been controlled before touching moving parts.\n5. Allow hot components to cool before handling them.\n6. Wear the personal protective equipment required by the site procedure.\n7. Only trained and authorized personnel should perform maintenance work.",
+        "similarity_score": 0.6520986282325827
+      },
+      {
+        "source": "machine_safety.txt",
+        "text": "﻿INDUSTRIAL MACHINE SAFETY INSTRUCTIONS\n\nBEFORE MAINTENANCE OR REPAIR",
+        "similarity_score": 0.6451135045883267
+      },
+      {
+        "source": "machine_safety.txt",
+        "text": "RESTARTING EQUIPMENT\n\nInspect the work area and confirm that tools and loose materials have been removed.\nEnsure guards and protective devices are correctly restored.\nFollow the approved site procedure before restarting equipment.\nNever bypass a machine guard or safety interlock.",
+        "similarity_score": 0.6210916132516031
+      }
+    ],
+    "generated_response": "The available maintenance documents do not provide sufficient information to answer this question."
+  },
+  {
+    "timestamp": "2026-12-25T08:07:08.062125+00:00",
+    "query": "What are the daily inspection tasks for a conveyor?",
+    "retrieved_chunks": [
+      {
+        "source": "preventive_maintenance.txt",
+        "text": "﻿PREVENTIVE MAINTENANCE GUIDANCE\n\nDAILY CHECKS\n\n1. Observe equipment for unusual noise and vibration.\n2. Check for visible leaks, damage, or loose components.\n3. Confirm that safety guards are in place.\n4. Keep equipment surroundings clean.\n5. Record abnormal observations.\n\nWEEKLY CHECKS\n\n1. Inspect conveyor belt condition and tracking.\n2. Inspect accessible rollers and mounting points.\n3. Check for visible wear on moving components.\n4. Review maintenance records for recurring faults.",
+        "similarity_score": 0.7004959175979151
+      },
+      {
+        "source": "maintenance_manual.txt",
+        "text": "﻿MACHINE: INDUSTRIAL CONVEYOR BELT\n\nROUTINE MAINTENANCE\n\n1. Inspect conveyor belt tension regularly.\n2. Check the belt surface for cracks, tears, and unusual wear.\n3. Check for unusual vibration during normal operation.\n4. Inspect conveyor rollers for alignment and visible damage.\n5. Lubricate moving components according to the equipment manufacturer's instructions.\n6. Keep the conveyor area clean and free from accumulated debris.\n7. Record inspection findings in the maintenance log.",
+        "similarity_score": 0.6800577938634971
+      },
+      {
+        "source": "maintenance_manual.txt",
+        "text": "BELT INSPECTION\n\nInspect the belt along its accessible length for uneven wear and damage.\nCheck that the belt tracks centrally and does not rub against the frame.\nInvestigate unusual noise or vibration before returning equipment to normal service.",
+        "similarity_score": 0.629765518968842
+      }
+    ],
+    "generated_response": "Based on the provided documents, the daily checks for equipment (such as a conveyor) are:\n\n1. Observe equipment for unusual noise and vibration.\n2. Check for visible leaks, damage, or loose components.\n3. Confirm that safety guards are in place.\n4. Keep equipment surroundings clean.\n5. Record abnormal observations."
+  },
+  {
+    "timestamp": "2026-12-25T08:07:15.583759+00:00",
+    "query": "How should damaged electrical wiring be handled?",
+    "retrieved_chunks": [
+      {
+        "source": "troubleshooting.txt",
+        "text": "OVERHEATING\n\nStop the equipment if overheating creates an unsafe operating condition.\nAllow hot components to cool before inspection.\nRecord temperature observations and inspect for visible damage.\nThe cause of overheating must be identified before selecting corrective action.\n\nSENSOR FAULTS",
+        "similarity_score": 0.5029949214654712
+      },
+      {
+        "source": "troubleshooting.txt",
+        "text": "UNUSUAL MECHANICAL NOISE\n\nStop and inspect equipment according to the approved safety procedure.\nCheck for loose components, damaged rollers, bearing wear, and insufficient lubrication.\nDo not continue operating equipment when the noise indicates possible damage.\n\nOVERHEATING",
+        "similarity_score": 0.4684241797086529
+      },
+      {
+        "source": "troubleshooting.txt",
+        "text": "SENSOR FAULTS\n\nCheck sensor connections and inspect cables for visible damage.\nConfirm that the sensor has a suitable power supply where applicable.\nCompare sensor readings with the equipment's documented operating range.\nUse the manufacturer's calibration procedure when available.",
+        "similarity_score": 0.4670496866850157
+      }
+    ],
+    "generated_response": "The available maintenance documents do not provide sufficient information to answer this question."
+  },
+  {
+    "timestamp": "2026-12-25T08:07:19.933126+00:00",
+    "query": "What should be checked if a conveyor belt makes unusual noise?",
+    "retrieved_chunks": [
+      {
+        "source": "troubleshooting.txt",
+        "text": "﻿INDUSTRIAL EQUIPMENT TROUBLESHOOTING GUIDE\n\nCONVEYOR BELT VIBRATION\n\nUnusual conveyor vibration may be associated with belt tension, roller alignment,\nworn components, or loose mounting points.\n\nRecommended inspection actions:\n1. Inspect belt tension.\n2. Check roller alignment.\n3. Inspect rollers and bearings for visible wear or damage.\n4. Check mounting points for looseness.\n5. Check whether material is distributed unevenly on the belt.\n6. Record the observed symptoms and inspection findings.",
+        "similarity_score": 0.6591802892333529
+      },
+      {
+        "source": "troubleshooting.txt",
+        "text": "UNUSUAL MECHANICAL NOISE\n\nStop and inspect equipment according to the approved safety procedure.\nCheck for loose components, damaged rollers, bearing wear, and insufficient lubrication.\nDo not continue operating equipment when the noise indicates possible damage.\n\nOVERHEATING",
+        "similarity_score": 0.6484147407916394
+      },
+      {
+        "source": "maintenance_manual.txt",
+        "text": "BELT INSPECTION\n\nInspect the belt along its accessible length for uneven wear and damage.\nCheck that the belt tracks centrally and does not rub against the frame.\nInvestigate unusual noise or vibration before returning equipment to normal service.",
+        "similarity_score": 0.6441395330660884
+      }
+    ],
+    "generated_response": "Based on the provided maintenance documents, if equipment makes unusual mechanical noise, you should:\n\n* Stop and inspect equipment according to the approved safety procedure.\n* Check for loose components, damaged rollers, bearing wear, and insufficient lubrication. \n* Do not continue operating equipment when the noise indicates possible damage.\n* Investigate unusual noise or vibration before returning equipment to normal service."
+  },
+  {
+    "timestamp": "2026-12-25T08:07:29.268940+00:00",
+    "query": "What is the recommended preventive maintenance frequency?",
+    "retrieved_chunks": [
+      {
+        "source": "preventive_maintenance.txt",
+        "text": "﻿PREVENTIVE MAINTENANCE GUIDANCE\n\nDAILY CHECKS\n\n1. Observe equipment for unusual noise and vibration.\n2. Check for visible leaks, damage, or loose components.\n3. Confirm that safety guards are in place.\n4. Keep equipment surroundings clean.\n5. Record abnormal observations.\n\nWEEKLY CHECKS\n\n1. Inspect conveyor belt condition and tracking.\n2. Inspect accessible rollers and mounting points.\n3. Check for visible wear on moving components.\n4. Review maintenance records for recurring faults.",
+        "similarity_score": 0.639199037336793
+      },
+      {
+        "source": "preventive_maintenance.txt",
+        "text": "PERIODIC MAINTENANCE\n\nLubrication intervals, component replacement intervals, and detailed inspection\nfrequencies must follow the specific equipment manufacturer's recommendations.\n\nThis document does not establish universal torque values, temperature limits,\nor calibration intervals.",
+        "similarity_score": 0.6212502118425496
+      },
+      {
+        "source": "maintenance_manual.txt",
+        "text": "﻿MACHINE: INDUSTRIAL CONVEYOR BELT\n\nROUTINE MAINTENANCE\n\n1. Inspect conveyor belt tension regularly.\n2. Check the belt surface for cracks, tears, and unusual wear.\n3. Check for unusual vibration during normal operation.\n4. Inspect conveyor rollers for alignment and visible damage.\n5. Lubricate moving components according to the equipment manufacturer's instructions.\n6. Keep the conveyor area clean and free from accumulated debris.\n7. Record inspection findings in the maintenance log.",
+        "similarity_score": 0.5411723376367608
+      }
+    ],
+    "generated_response": "Based on the supplied context, the preventive maintenance guidance includes the following frequencies:\n\n* **Daily Checks:**\n  1. Observe equipment for unusual noise and vibration.\n  2. Check for visible leaks, damage, or loose components.\n  3. Confirm that safety guards are in place.\n  4. Keep equipment surroundings clean.\n  5. Record abnormal observations.\n\n* **Weekly Checks:**\n  1. Inspect conveyor belt condition and tracking.\n  2. Inspect accessible rollers and mounting points.\n  3. Check for visible wear on moving components.\n  4. Review maintenance records for recurring faults.\n\nAdditionally, regarding periodic maintenance, the context states that lubrication intervals, component replacement intervals, and detailed inspection frequencies must follow the specific equipment manufacturer's recommendations."
+  },
+  {
+    "timestamp": "2026-12-25T08:07:32.673111+00:00",
+    "query": "What should be done when a temperature sensor gives abnormal readings?",
+    "retrieved_chunks": [
+      {
+        "source": "troubleshooting.txt",
+        "text": "OVERHEATING\n\nStop the equipment if overheating creates an unsafe operating condition.\nAllow hot components to cool before inspection.\nRecord temperature observations and inspect for visible damage.\nThe cause of overheating must be identified before selecting corrective action.\n\nSENSOR FAULTS",
+        "similarity_score": 0.6539045363975775
+      },
+      {
+        "source": "troubleshooting.txt",
+        "text": "SENSOR FAULTS\n\nCheck sensor connections and inspect cables for visible damage.\nConfirm that the sensor has a suitable power supply where applicable.\nCompare sensor readings with the equipment's documented operating range.\nUse the manufacturer's calibration procedure when available.",
+        "similarity_score": 0.6381443124528078
+      },
+      {
+        "source": "troubleshooting.txt",
+        "text": "UNUSUAL MECHANICAL NOISE\n\nStop and inspect equipment according to the approved safety procedure.\nCheck for loose components, damaged rollers, bearing wear, and insufficient lubrication.\nDo not continue operating equipment when the noise indicates possible damage.\n\nOVERHEATING",
+        "similarity_score": 0.5009961493216906
+      }
+    ],
+    "generated_response": "Based on the supplied maintenance documents, the procedures for sensor faults are:\n\n* Check sensor connections and inspect cables for visible damage.\n* Confirm that the sensor has a suitable power supply where applicable.\n* Compare sensor readings with the equipment's documented operating range.\n* Use the manufacturer's calibration procedure when available."
+  },
+  {
+    "timestamp": "2026-12-25T08:07:36.471087+00:00",
+    "query": "What PPE is required during maintenance?",
+    "retrieved_chunks": [
+      {
+        "source": "machine_safety.txt",
+        "text": "BEFORE MAINTENANCE OR REPAIR\n\n1. Stop the machine before performing maintenance or repairs.\n2. Isolate all applicable energy sources before beginning work.\n3. Apply the site's lockout and tagout procedure.\n4. Verify that hazardous energy has been controlled before touching moving parts.\n5. Allow hot components to cool before handling them.\n6. Wear the personal protective equipment required by the site procedure.\n7. Only trained and authorized personnel should perform maintenance work.",
+        "similarity_score": 0.6124249989391564
+      },
+      {
+        "source": "preventive_maintenance.txt",
+        "text": "PERIODIC MAINTENANCE\n\nLubrication intervals, component replacement intervals, and detailed inspection\nfrequencies must follow the specific equipment manufacturer's recommendations.\n\nThis document does not establish universal torque values, temperature limits,\nor calibration intervals.",
+        "similarity_score": 0.584829054848709
+      },
+      {
+        "source": "machine_safety.txt",
+        "text": "RESTARTING EQUIPMENT\n\nInspect the work area and confirm that tools and loose materials have been removed.\nEnsure guards and protective devices are correctly restored.\nFollow the approved site procedure before restarting equipment.\nNever bypass a machine guard or safety interlock.",
+        "similarity_score": 0.5713314001725496
+      }
+    ],
+    "generated_response": "Based on the supplied maintenance documents, the PPE requirement is:\n\n* Wear the personal protective equipment required by the site procedure."
+  },
+  {
+    "timestamp": "2026-12-25T08:07:42.873373+00:00",
+    "query": "How should a machine be isolated before maintenance?",
+    "retrieved_chunks": [
+      {
+        "source": "machine_safety.txt",
+        "text": "BEFORE MAINTENANCE OR REPAIR\n\n1. Stop the machine before performing maintenance or repairs.\n2. Isolate all applicable energy sources before beginning work.\n3. Apply the site's lockout and tagout procedure.\n4. Verify that hazardous energy has been controlled before touching moving parts.\n5. Allow hot components to cool before handling them.\n6. Wear the personal protective equipment required by the site procedure.\n7. Only trained and authorized personnel should perform maintenance work.",
+        "similarity_score": 0.6903769018123588
+      },
+      {
+        "source": "machine_safety.txt",
+        "text": "﻿INDUSTRIAL MACHINE SAFETY INSTRUCTIONS\n\nBEFORE MAINTENANCE OR REPAIR",
+        "similarity_score": 0.6355970833693549
+      },
+      {
+        "source": "machine_safety.txt",
+        "text": "RESTARTING EQUIPMENT\n\nInspect the work area and confirm that tools and loose materials have been removed.\nEnsure guards and protective devices are correctly restored.\nFollow the approved site procedure before restarting equipment.\nNever bypass a machine guard or safety interlock.",
+        "similarity_score": 0.611943681929162
+      }
+    ],
+    "generated_response": "Based on the supplied maintenance documents, to isolate the machine before maintenance, you must:\n\n1. Stop the machine before performing maintenance or repairs.\n2. Isolate all applicable energy sources before beginning work.\n3. Apply the site's lockout and tagout procedure.\n4. Verify that hazardous energy has been controlled before touching moving parts."
+  },
+  {
+    "timestamp": "2026-12-25T08:07:48.211809+00:00",
+    "query": "What is the sensor calibration interval?",
+    "retrieved_chunks": [
+      {
+        "source": "troubleshooting.txt",
+        "text": "SENSOR FAULTS\n\nCheck sensor connections and inspect cables for visible damage.\nConfirm that the sensor has a suitable power supply where applicable.\nCompare sensor readings with the equipment's documented operating range.\nUse the manufacturer's calibration procedure when available.",
+        "similarity_score": 0.6114784650152988
+      },
+      {
+        "source": "preventive_maintenance.txt",
+        "text": "PERIODIC MAINTENANCE\n\nLubrication intervals, component replacement intervals, and detailed inspection\nfrequencies must follow the specific equipment manufacturer's recommendations.\n\nThis document does not establish universal torque values, temperature limits,\nor calibration intervals.",
+        "similarity_score": 0.5814380880049165
+      },
+      {
+        "source": "troubleshooting.txt",
+        "text": "OVERHEATING\n\nStop the equipment if overheating creates an unsafe operating condition.\nAllow hot components to cool before inspection.\nRecord temperature observations and inspect for visible damage.\nThe cause of overheating must be identified before selecting corrective action.\n\nSENSOR FAULTS",
+        "similarity_score": 0.519908620360287
+      }
+    ],
+    "generated_response": "The available maintenance documents do not provide sufficient information to answer this question."
+  },
+  {
+    "timestamp": "2026-12-25T08:07:51.391441+00:00",
+    "query": "Who invented the telephone?",
+    "retrieved_chunks": [
+      {
+        "source": "preventive_maintenance.txt",
+        "text": "PERIODIC MAINTENANCE\n\nLubrication intervals, component replacement intervals, and detailed inspection\nfrequencies must follow the specific equipment manufacturer's recommendations.\n\nThis document does not establish universal torque values, temperature limits,\nor calibration intervals.",
+        "similarity_score": 0.3293658371093249
+      },
+      {
+        "source": "troubleshooting.txt",
+        "text": "UNUSUAL MECHANICAL NOISE\n\nStop and inspect equipment according to the approved safety procedure.\nCheck for loose components, damaged rollers, bearing wear, and insufficient lubrication.\nDo not continue operating equipment when the noise indicates possible damage.\n\nOVERHEATING",
+        "similarity_score": 0.3280243872149201
+      },
+      {
+        "source": "machine_safety.txt",
+        "text": "﻿INDUSTRIAL MACHINE SAFETY INSTRUCTIONS\n\nBEFORE MAINTENANCE OR REPAIR",
+        "similarity_score": 0.3205186656978576
+      }
+    ],
+    "generated_response": "The available maintenance documents do not provide sufficient information to answer this question."
+  }
+]

@@ -1,0 +1,26 @@
+﻿# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Editors
+.vscode/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Vector database
+task-4-rag-assistant/vector_db/
+
+# Runtime logs
+*.log
+*.jsonl

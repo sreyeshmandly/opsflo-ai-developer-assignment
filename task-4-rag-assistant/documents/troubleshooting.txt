@@ -1,0 +1,34 @@
+﻿INDUSTRIAL EQUIPMENT TROUBLESHOOTING GUIDE
+
+CONVEYOR BELT VIBRATION
+
+Unusual conveyor vibration may be associated with belt tension, roller alignment,
+worn components, or loose mounting points.
+
+Recommended inspection actions:
+1. Inspect belt tension.
+2. Check roller alignment.
+3. Inspect rollers and bearings for visible wear or damage.
+4. Check mounting points for looseness.
+5. Check whether material is distributed unevenly on the belt.
+6. Record the observed symptoms and inspection findings.
+
+UNUSUAL MECHANICAL NOISE
+
+Stop and inspect equipment according to the approved safety procedure.
+Check for loose components, damaged rollers, bearing wear, and insufficient lubrication.
+Do not continue operating equipment when the noise indicates possible damage.
+
+OVERHEATING
+
+Stop the equipment if overheating creates an unsafe operating condition.
+Allow hot components to cool before inspection.
+Record temperature observations and inspect for visible damage.
+The cause of overheating must be identified before selecting corrective action.
+
+SENSOR FAULTS
+
+Check sensor connections and inspect cables for visible damage.
+Confirm that the sensor has a suitable power supply where applicable.
+Compare sensor readings with the equipment's documented operating range.
+Use the manufacturer's calibration procedure when available.
